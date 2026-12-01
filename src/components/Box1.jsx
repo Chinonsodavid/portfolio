@@ -6,7 +6,7 @@ function Box1() {
       <small className="small">Get to know more</small>
       <h1 className="h1">About Me</h1>
       <div className="parent">
-        <img src="/img1.JPG" alt="" />
+        <img src={`${import.meta.env.BASE_URL}img1.JPG`} alt="" />
         <div className="child1">
           <div className="child2">
             <div className="child2_A">

@@ -3,7 +3,7 @@ import React from "react";
 function Landing() {
   return (
     <div className="landing">
-      <img src="/img2.JPG" alt="" />
+      <img src={`${import.meta.env.BASE_URL}img2.JPG`} alt="" />
       <div className="text">
         <h5>Hello,i'm</h5>
         <h2>Lateef Busari</h2>
